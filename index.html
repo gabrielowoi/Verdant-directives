@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verdant</title>
+    <link rel="stylesheet" href="src/output.css">
+      <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+    <script src="tech.js" defer></script>
+</head>
+
+
+<body>
+    
+    <!-- ===THE NAVBAR=== -->
+     
+     <HEADER class="navbar">
+        <div class="flex h-fit gap-2 font-serif">
+            <div class="w-7 h-7 rounded-full bg-green-950"></div>
+            <div class="text-xl text-green-900 font-serif font-bold">Verdant</div>
+        </div>
+          
+        <nav class="navbox max-[1027px]:translate-x-full">
+            <div class="navcont font-sans pl-5 relative">
+                 <button class="btn-close absolute right-0 min-[1027px]:hidden block"><i class="ph ph-x x text-green-700 text-2xl"></i></button>
+                <a href="" class="navlinks">Home</a>
+                <a href="" class="navlinks">Our farms</a>
+                <a href="" class="navlinks">Recipes</a>
+                <a href="" class="navlinks">Membership</a>
+            </div>
+
+            <div class="flex max-[1026px]:flex-col max-[1027px]:gap-5 gap-2">
+                <input type="text" class="focus-within:ring-2 focus-within:ring-green-600 form-cont" placeholder="search greens, bread">
+                <button type="submit" class="active:bg-green-950 hover:text-white hover:bg-green-700 border btn focus:outline-none border-slate-300 bg-white  py-2">Log in</button>
+                <button type="submit" class="btn btn-success">Basket</button>
+               
+            </div>  
+
+        </nav>
+        
+         <button type="button" class="toggler-btn hamburger min-[1027px]:hidden block"><i class="ph ph-list nav-toggler text-black text-2xl"></i></button>
+        
+    </HEADER>
+
+
+    <!-- ====THE GREEN NAV=== -->
+    <ASIDE class="bg-green-900  text-white text-center px-4 py-2 flex items-baseline justify-center gap-1">
+        <div class="rounded-full w-2 h-2 bg-yellow-700"></div>
+        <p class="text-white text-[min(10vw,12px)]">same day harvest deivery-order by 2pm, on your porch by 6pm </p>
+    </ASIDE>
+
+    <!-- ===THE HERO SECTION=== -->
+    <SECTION class="hero bg-bgcolor min-h-dvh grid md:grid-cols-2 px-4 ">
+     <div class="flex flex-col gap-5 h-fit">
+        <div class="text-xs flex gap-4 min-[900px]:w-3/5 items-center bg-white py-0.5 ps-0.5 pe-3  rounded-full border border-slate-300">
+            <button class="btn shadow-none w-fit bg-green-200 text">New</button>
+            <p class="text-slate-500">Stone Hollow Farm strawberries are back</p>
+        </div>
+
+        <h1 class="text-[min(10vw,60px)] text-shadow-green-950 font-serif">Groceries that still taste like the farm</h1>
+        <p class="text-black/70 text-[min(10vw,14px)]">Picked at dawn from 42 family farms, packed without plastic, and delivered to your door in under 4 hours. Fresher than the market, easier than the list</p>
+        <div class="focus-within:ring-2 focus-within:ring-green-600 text-xs flex justify-between gap-1 min-[900px]:w-3/5 items-center bg-white py-0.5 pe-0.5 ps-3 rounded-full border border-slate-300">
+            <input type="text" class="flex-1 focus:outline-none" placeholder="Enter Zip e.g 11215">
+            <button class="btn btn-success w-fit">Shop Fresh</button>
+        </div>
+     </div> 
+     
+     <div class="rounded-sm bg-white md:w-3/4 md:ms-auto border border-slate-300 flexgap-5 p-2 h-fit">
+        <img src="assests/bg-image.png" class="block w-full h-auto mx-auto" alt="">
+     </div>
+    </SECTION>
+
+</body>
+
+
+</html>

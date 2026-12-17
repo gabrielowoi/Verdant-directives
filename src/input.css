@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@layer base{
+    
+}
+
+@theme{
+    --color-bgcolor:#FAF7EE; 
+    --color-linktext: #6F6A5C;
+    --font-DMsans:"DM Sans";
+    
+}
+
+@layer components{
+    .navbar{
+        @apply flex min-[1026px]:items-center p-5  
+        top-0 shadow-md z-50 w-full bg-bgcolor max-[1027px]:justify-between sticky
+    }
+
+    .navlinks{
+        @apply text-linktext text-sm hover:text-black hover:text-xs
+        transition-all  duration-300
+    }
+
+    .navbox{
+        @apply min-[1027px]:flex-1 flex min-[1027px]:items-center max-[1027px]:gap-5 min-[1027px]:justify-between 
+        flex-col min-[1027px]:flex-row  bg-bgcolor max-[1027px]:absolute max-[1027px]:min-h-vh
+        max-[1027px]:px-5 max-[1027px]:w-3/4 right-0 max-[1027px]:py-2 max-[1027px]:shadow-md transition-all duration-500 ease-in-out 
+    }
+
+    .navcont{
+        @apply flex min-[1026px]:items-center max-[1027px]:gap-10 gap-2.5 font-DMsans max-[1026px]:flex-col
+    }
+
+    .hero{
+        @apply p-5 w-full 
+    }
+
+    .form-cont{
+         @apply border rounded-full ps-6 pe-30 text-slate-600 focus:outline-none border-slate-300 bg-white  py-2
+    }
+    .btn{
+       @apply rounded-full px-5  py-2 max-[1027px]:w-1/2 max-[1027px]:shadow-md
+    }
+
+    .btn-success{
+        @apply  focus:outline-none active:bg-green-950 hover:bg-green-600 transition-all ease-in-out duration-300 bg-green-700 text-white 
+        max-[1027px]:w-1/2 max-[1027px]:shadow-md
+    }
+}

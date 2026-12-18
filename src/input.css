@@ -1,5 +1,5 @@
 @import "tailwindcss";
-
+@plugin "daisyui";
 @layer base{
     
 }
@@ -24,7 +24,7 @@
 
     .navbox{
         @apply min-[1027px]:flex-1 flex min-[1027px]:items-center max-[1027px]:gap-5 min-[1027px]:justify-between 
-        flex-col min-[1027px]:flex-row  bg-bgcolor max-[1027px]:absolute max-[1027px]:min-h-vh
+        flex-col min-[1027px]:flex-row  bg-bgcolor max-[1027px]:absolute max-[1027px]:min-h-dvh
         max-[1027px]:px-5 max-[1027px]:w-3/4 right-0 max-[1027px]:py-2 max-[1027px]:shadow-md transition-all duration-500 ease-in-out 
     }
 

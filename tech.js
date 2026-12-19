@@ -1,7 +1,13 @@
 const btnToggler = document.querySelector(".hamburger");
-const btnTogglerClose = document.querySelector(".btn-close")
+const navbar = document.querySelector(".navbar-cont");
+console.log(navbar);
+
 const sideNavbar = document.querySelector(".navbox");
+
 btnToggler.addEventListener('click', () => {
     sideNavbar.classList.toggle('hidden');
 });
 
+
+    
+    
